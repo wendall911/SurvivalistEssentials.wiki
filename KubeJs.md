@@ -8,6 +8,24 @@ When creating custom items with KubeJs, like in this tutorial: [Item Registry Tu
 **items.js:**
 ```
 StartupEvents.registry('item', event => {
-    event.create('thing', 'axe').tier('diamond').attackDamageBaseline(100.0).texture('layer0', 'survivalistessentials:item/crude_hatchet').tag("minecraft:axes") // <-- This works!
-    event.create('thing', 'axe').tier('diamond').attackDamageBaseline(100.0).texture('layer0', 'survivalistessentials:item/crude_hatchet') // <-- This doesn't work!!!
+    event.create('working_thing', 'axe').tier('diamond').attackDamageBaseline(100.0).texture('layer0', 'survivalistessentials:item/crude_hatchet').tag("minecraft:axes") // <-- This works!
+    event.create('broken_thing', 'axe').tier('diamond').attackDamageBaseline(100.0).texture('layer0', 'survivalistessentials:item/crude_hatchet') // <-- This doesn't work!!!
 }
+
+### Supported Tags
+* Axes
+  * survivalistessentials:axe_tools
+  * minecraft:axes
+* Pickaxes
+  * survivalistessentials:pickaxe_tools
+  * minecraft:pickaxes
+* Shovels
+  * survivalistessentials:shovel_tools
+  * minecraft:shovels
+* Hoes
+  * survivalistessentials:hoe_tools
+  * minecraft:hoes
+* Shears
+  * survivalistessentials:shear_tools
+  * forge:shears // On 1.20.1 or earlier
+  * t:shears // On 1.21.1 or later
