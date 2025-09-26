@@ -19,6 +19,7 @@ StartupEvents.registry('item', event => {
 * Pickaxes
   * survivalistessentials:pickaxe_tools
   * minecraft:pickaxes
+  * c:tools/mining_tool // On 1.21.1 or later
 * Shovels
   * survivalistessentials:shovel_tools
   * minecraft:shovels
@@ -28,4 +29,4 @@ StartupEvents.registry('item', event => {
 * Shears
   * survivalistessentials:shear_tools
   * forge:shears // On 1.20.1 or earlier
-  * t:shears // On 1.21.1 or later
+  * c:tools/shear // On 1.21.1 or later
